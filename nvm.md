@@ -2,6 +2,8 @@
 
 Почитать про `nvm` можно в краткой заметки [Меденджер версий JavaScript](https://guides.hexlet.io/version_managers/).
 
+Подробная инструкция по устанвке [quick-tip-multiple-versions-node-nvm](https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/)
+
 Кратко:
 
 1. необходимо его установить:
